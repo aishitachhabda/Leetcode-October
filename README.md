@@ -271,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/aishitachhabda/Leetcode-October/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/aishitachhabda/Leetcode-October/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
