@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/aishitachhabda/Leetcode-October/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/aishitachhabda/Leetcode-October/tree/master/0278-first-bad-version) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/aishitachhabda/Leetcode-October/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Memoization
 |  |
@@ -275,4 +276,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0178-rank-scores](https://github.com/aishitachhabda/Leetcode-October/tree/master/0178-rank-scores) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/aishitachhabda/Leetcode-October/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
